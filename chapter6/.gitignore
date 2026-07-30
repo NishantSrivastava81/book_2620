@@ -1,0 +1,17 @@
+# Secrets - never commit. Use .env.example as the template.
+.env
+
+# Virtual environments
+.venv/
+.venv-*/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# CrewAI / recipe run artefacts
+db/
+research_bot_memory.json

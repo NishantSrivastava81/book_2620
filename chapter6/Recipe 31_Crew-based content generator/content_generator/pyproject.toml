@@ -1,0 +1,23 @@
+[project]
+name = "content_generator"
+version = "0.1.0"
+description = "content-generator using crewAI"
+authors = [{ name = "Your Name", email = "you@example.com" }]
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "crewai[tools]>=0.150.0,<2.0.0",
+    # CrewAI 1.x routes `azure/...` models through a native provider that
+    # depends on this SDK. Without it you get an ImportError at Agent creation.
+    "azure-ai-inference>=1.0.0b9",
+]
+
+[project.scripts]
+content_generator = "content_generator.main:run"
+run_crew = "content_generator.main:run"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.crewai]
+type = "crew"

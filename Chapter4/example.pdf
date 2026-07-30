@@ -1,0 +1,93 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 636 >>
+stream
+BT
+/F1 11 Tf
+72 730 Td
+14 TL
+(Northwind Traders - Employee Handbook) Tj
+T*
+(Section 1: Remote Work Policy) Tj
+T*
+(Employees may work remotely up to three days per week.) Tj
+T*
+(Managers approve schedules at the start of each quarter.) Tj
+T*
+(Core collaboration hours are 10:00 to 16:00 local time.) Tj
+T*
+(Home office equipment is provided on request.) Tj
+T*
+(Section 2: Expense Reimbursement) Tj
+T*
+(Submit receipts within 30 days of the expense date.) Tj
+T*
+(Claims over 500 USD require director sign-off.) Tj
+T*
+(Mileage is reimbursed at the published annual rate.) Tj
+T*
+(Client entertainment needs prior written approval.) Tj
+T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+6 0 obj
+<< /Length 580 >>
+stream
+BT
+/F1 11 Tf
+72 730 Td
+14 TL
+(Section 3: Security Requirements) Tj
+T*
+(All laptops must use full disk encryption.) Tj
+T*
+(Multi-factor authentication is mandatory for email.) Tj
+T*
+(Passwords rotate every 180 days for privileged accounts.) Tj
+T*
+(Removable media is blocked on engineering machines.) Tj
+T*
+(Section 4: Support Contacts) Tj
+T*
+(IT helpdesk is available 08:00 to 20:00 on weekdays.) Tj
+T*
+(Report security incidents to the SOC immediately.) Tj
+T*
+(Payroll questions go to the HR shared mailbox.) Tj
+T*
+(Facilities requests are raised in the service portal.) Tj
+T*
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000000934 00000 n 
+0000001060 00000 n 
+0000001691 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+1761
+%%EOF

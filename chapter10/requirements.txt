@@ -1,0 +1,15 @@
+# Chapter 10 - Multi-Agent Recipes
+# Versions pinned to the set these notebooks were verified against.
+# LangGraph and LangChain 1.x still make breaking changes between minor
+# releases, so unpin at your own risk.
+
+langgraph==1.0.8
+langchain==1.2.10
+langchain-core==1.2.11
+langchain-openai==1.1.9
+python-dotenv==1.2.1
+typing_extensions==4.15.0
+
+# Notebook runtime
+jupyter==1.1.1
+ipykernel==7.2.0

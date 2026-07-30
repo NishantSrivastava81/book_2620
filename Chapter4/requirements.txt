@@ -1,0 +1,28 @@
+# Chapter 4 recipe notebooks (Recipe 14-23)
+# Verified against LangChain 1.3.x / LangGraph 1.2.x on Python 3.14, Windows.
+
+langchain
+langchain-core
+langchain-openai
+langchain-community
+langchain-text-splitters
+
+# Provides the deprecated ConversationBufferMemory used in Recipe 17.
+# LangChain 1.x removed langchain.memory / langchain.prompts / langchain.text_splitter.
+langchain-classic
+
+langgraph
+langgraph-supervisor
+langgraph-swarm
+
+# Recipe 23: mcp 2.x breaks mcp.server.fastmcp and langchain-mcp-adapters.
+mcp<2
+langchain-mcp-adapters
+
+# Recipe 16: PDF text extraction for PyPDFLoader.
+pypdf
+
+python-dotenv
+
+# Notebook execution.
+ipykernel

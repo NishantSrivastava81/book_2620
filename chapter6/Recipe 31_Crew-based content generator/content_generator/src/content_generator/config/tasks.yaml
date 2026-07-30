@@ -1,0 +1,28 @@
+research_task:
+  description: >
+    Conduct thorough research on the topic {topic}. Find 5–10 key insights or data points.
+  expected_output: >
+    A bulleted list of 5–10 research facts and stats related to {topic}.
+  agent: researcher
+
+outline_task:
+  description: >
+    Use the research to create a detailed outline for a blog post or article on {topic}.
+  expected_output: >
+    A markdown-formatted outline with sections, subsections, and bullet points.
+  agent: outliner
+
+writing_task:
+  description: >
+    Use the outline to write a complete long-form blog post on {topic}.
+  expected_output: >
+    A 700–1000 word article with introduction, body, and conclusion formatted in markdown.
+  agent: writer
+
+editing_task:
+  description: >
+    Proofread and edit the draft for grammar, coherence, tone, and flow.
+  expected_output: >
+    A polished version of the blog post in markdown format, ready for publication.
+  agent: editor
+  output_file: output/final_article.md

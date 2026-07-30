@@ -1,0 +1,26 @@
+review_resume_task:  
+  description: >  
+    Review the resume of the candidate: "{candidate_name}"  
+    Resume: {resume_text}  
+    Job criteria: {job_criteria}  
+    Your review should:  
+    1. Evaluate the candidate's qualifications and experience against the job criteria  
+    2. Identify strengths and weaknesses  
+    3. Provide a summary of the evaluation  
+  expected_output: >  
+    A structured review of the candidate's resume.  
+  agent: resume_reviewer  
+  
+generate_report_task:  
+  description: >  
+    Generate a structured interview screening report for the candidate: "{candidate_name}"  
+    Resume review summary: {resume_review_summary}  
+    Your report should:  
+    1. Summarize the candidate's suitability for the job  
+    2. Highlight key strengths and areas for improvement  
+    3. Provide a recommendation for shortlisting or rejection  
+  expected_output: >  
+    A detailed interview screening report.  
+  agent: interviewer  
+  context:  
+    - review_resume_task  
